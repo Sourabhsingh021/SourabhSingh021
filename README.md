@@ -1,12 +1,12 @@
 # Hi, I'm Sourabh Singh 👋
 
-Frontend-focused **MERN Stack Developer** interested in building responsive, user-friendly web applications and turning ideas into practical products.
+Full Stack MERN Stack Developer passionate about building scalable, responsive, and user-friendly web applications. Interested in developing end-to-end solutions, from interactive frontend interfaces to robust backend services and database management.
 
-- 🔭 Building full-stack web applications with the MERN stack
-- 🌱 Strengthening my skills in React.js, JavaScript, Node.js, Express.js, MongoDB, and Data Structures & Algorithms
-- 💡 Interested in frontend engineering, API integration, and clean application architecture
-- 🤝 Open to collaborating on React.js and MERN stack projects
-- 💬 Ask me about JavaScript, React.js, Node.js, Express.js, MongoDB, and frontend development
+- 🔭 Building full-stack web applications using the MERN stack
+- 🌱 Continuously learning and improving my skills in JavaScript, React.js, Node.js, Express.js, MongoDB, SQL, and Data Structures & Algorithms
+- 💡 Interested in full-stack development, REST API design, database management, and scalable application architecture
+- 🤝 Open to collaborating on full-stack and MERN stack projects
+- 💬 Ask me about JavaScript, React.js, Node.js, Express.js, MongoDB, SQL, and API integration
 
 ## 🌐 Connect with me
 
